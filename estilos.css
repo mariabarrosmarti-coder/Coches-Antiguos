@@ -1,0 +1,121 @@
+header {
+    background-image: linear-gradient(to right, rgb(1, 61, 74), rgba(67, 135, 143, 0)), url(fotos/DEPORTIVO.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 0%;
+    padding: 10px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+h2 {
+    color: rgb(185, 237, 240);
+    
+}
+
+h1.titulo {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 5em;
+    color: aliceblue;
+    padding: 0%;
+    margin-bottom: 0%;
+}
+
+h3 {
+    color: aliceblue;
+
+}
+
+button {
+    margin: 2%;
+    background-color: rgb(185, 237, 240);
+    border-radius: 0.5em;
+    border-color: aliceblue;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: x-large;
+    padding: 1%;
+}
+
+p.descripcion {
+    margin-left: 1%;
+    margin-top: 2%;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(18, 149, 156);
+}
+
+h1.indice {
+    
+    margin-left: 2.5%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 300%;
+    
+}
+
+h4 {
+    color: rgb(64, 64, 64);
+    margin-left: 2.5%;
+}
+
+p.seis {
+    font-size:xx-small;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(64, 64, 64);
+}
+
+div.linea {
+    display: flex; /* Hace que los divs hijos se alineen horizontalmente */
+    gap: 1%;
+    max-width: 100%;
+   
+}
+
+div.historico, div.lujo, div.deportivos, div.rally, div.todoterreno, div.electricos {
+    flex: 1; /* Hace que los divs ocupen el mismo ancho */
+    position: relative; /* Permite posicionar elementos dentro de estos divs */
+}
+
+div.historico img, div.lujo img, div.deportivos img, div.rally img, div.todoterreno img, div.electricos img {
+    
+    width: 100%;
+    height: 90%;        /* Obliga a que las dos midan exactamente 400px de alto */
+    object-fit: cover;    /* Recorta el borde sobrante en vez de aplastar o estirar la foto */
+    object-position: right; /* Centra el encuadre en el coche */
+    display: block; /* Elimina el espacio en blanco debajo de la imagen */
+    border-radius: 1em; /* Bordes redondeados */
+}
+
+div.lujo img {
+   
+    object-position: center; /* Centra el encuadre en el coche */
+    
+}
+
+
+
+
+div.historico-texto, div.lujo-texto, div.deportivos-texto, div.rally-texto, div.todoterreno-texto, div.electricos-texto {
+    
+    position: absolute;
+    font-size: 1em;
+    background-image: linear-gradient(to top, rgba(67, 135, 143, 0.5), rgba(0, 85, 94, 0));
+    bottom: 10%;  /* Esto es lo que hace que SUBA encima de la foto */
+    left: 2%;    /* Lo separa un poco del borde izquierdo de su foto */
+    color: black
+    
+}
+
+div p {
+    color:rgb(185, 237, 240);
+    
+}
+
+div h2 {
+    color: white;
+}
+
+p.descripcion {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:white;
+}
