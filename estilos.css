@@ -102,7 +102,7 @@ div.historico-texto, div.lujo-texto, div.deportivos-texto, div.rally-texto, div.
     background-image: linear-gradient(to top, rgba(67, 135, 143, 0.5), rgba(0, 85, 94, 0));
     bottom: 10%;  /* Esto es lo que hace que SUBA encima de la foto */
     left: 2%;    /* Lo separa un poco del borde izquierdo de su foto */
-    color: black
+    color: black;
     
 }
 
